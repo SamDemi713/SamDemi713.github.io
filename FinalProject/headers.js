@@ -6,6 +6,12 @@ checkButton.addEventListener("click", async function()
 {
 
 const url = websiteUrl.value;
+
+   if (url === "")
+{
+    // Display an error message in results
+    return;
+}
    
 const apiUrl = "https://presend.pages.dev/api/security-headers?url=" + encodeURIComponent(url);
 
