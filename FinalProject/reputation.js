@@ -24,7 +24,7 @@ const apiUrl = "https://presend.pages.dev/api/url-reputation?url=" + encodeURICo
 try
 {
 
-   results.textContent = "Analyzing website...";
+   results.textContent = "Checking URL reputation...";
 
 const response = await fetch(apiUrl);
 
