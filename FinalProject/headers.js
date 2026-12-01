@@ -16,6 +16,9 @@ const url = websiteUrl.value;
    
 const apiUrl = "https://presend.pages.dev/api/security-headers?url=" + encodeURIComponent(url);
 
+try
+{
+   
 const response = await fetch(apiUrl);
 
 const data = await response.json();
@@ -37,5 +40,6 @@ results.textContent = "Security Grade: " + data.grade + " | Score: " + data.scor
       results.appendChild(paragraph);
    }
 
+}
 }
 );
