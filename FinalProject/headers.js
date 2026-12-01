@@ -13,6 +13,11 @@ const url = websiteUrl.value;
    results.textContent = "Please enter a website URL.";
    return;
 }
+   if (!websiteUrl.checkValidity() || !(url.startsWith("https://") || url.startsWith("http://")))
+{
+    results.textContent = "Please enter a valid HTTP or HTTPS URL.";
+    return;
+}
    
 const apiUrl = "https://presend.pages.dev/api/security-headers?url=" + encodeURIComponent(url);
 
