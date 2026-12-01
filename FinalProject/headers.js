@@ -4,7 +4,16 @@ const results = document.getElementById("results");
 
 checkButton.addEventListener("click", async function()
 {
-    const url = websiteUrl.value;
-    results.textContent = url;
+
+const url = websiteUrl.value;
+   
+const apiUrl = "https://presend.pages.dev/api/security-headers?url=" + encodeURIComponent(url);
+
+const response = await fetch(apiUrl);
+
+const data = await response.json();
+
+console.log(data);
+
 }
 );
