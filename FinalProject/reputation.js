@@ -1,3 +1,35 @@
 const websiteUrl = document.getElementById("websiteUrl");
 const checkButton = document.getElementById("checkButton");
 const results = document.getElementById("results");
+
+checkButton.addEventListener("click", async function()
+{
+
+const url = websiteUrl.value;
+
+   if (url === "")
+{
+    // Display an error message in results
+   results.textContent = "Please enter a website URL.";
+   return;
+}
+   
+const apiUrl = "https://presend.pages.dev/api/security-headers?url=" + encodeURIComponent(url);
+
+const response = await fetch(apiUrl);
+
+const data = await response.json();
+
+console.log(data);
+
+results.textContent = "Security Grade: " + data.grade + " | Score: " + data.score + "/100";
+
+   for (const check of data.checks)
+   {
+      const paragraph = document.createElement("p");
+      paragraph.textContent = check.header + " - " + (check.present ? "Present" : "Missing") + " - " + check.points + "/" + check.max_points + " | " + check.advice
+      results.appendChild(paragraph);
+   }
+
+}
+);
