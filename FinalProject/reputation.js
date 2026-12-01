@@ -22,6 +22,8 @@ const data = await response.json();
 
 console.log(data);
 
+   results.textContent = "Status: " + data.status + " | " + data.note;
+
 
 }
 );
