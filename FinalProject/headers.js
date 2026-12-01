@@ -39,7 +39,9 @@ results.textContent = "Security Grade: " + data.grade + " | Score: " + data.scor
       paragraph.textContent = check.header + " - " + (check.present ? "Present" : "Missing") + " - " + check.points + "/" + check.max_points + " | " + check.advice
       results.appendChild(paragraph);
    }
-
-}
+catch (error)
+   {
+      results.textContent = "Unable to connect to the API.";
+   }
 }
 );
