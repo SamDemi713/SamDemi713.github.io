@@ -20,6 +20,12 @@ const response = await fetch(apiUrl);
 
 const data = await response.json();
 
+   if (!response.ok || typeof data.status !== "string")
+{
+    results.textContent = "Unable to retrieve reputation data.";
+    return;
+}
+
 console.log(data);
 
    results.textContent = "Status: " + data.status + " | " + data.note;
