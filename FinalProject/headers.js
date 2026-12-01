@@ -23,6 +23,7 @@ const apiUrl = "https://presend.pages.dev/api/security-headers?url=" + encodeURI
 
 try
 {
+   results.textContent = "Analyzing website...";
    
 const response = await fetch(apiUrl);
 
