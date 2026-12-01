@@ -22,14 +22,6 @@ const data = await response.json();
 
 console.log(data);
 
-results.textContent = "Security Grade: " + data.grade + " | Score: " + data.score + "/100";
-
-   for (const check of data.checks)
-   {
-      const paragraph = document.createElement("p");
-      paragraph.textContent = check.header + " - " + (check.present ? "Present" : "Missing") + " - " + check.points + "/" + check.max_points + " | " + check.advice
-      results.appendChild(paragraph);
-   }
 
 }
 );
