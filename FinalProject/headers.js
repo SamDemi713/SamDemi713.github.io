@@ -19,7 +19,9 @@ results.textContent = "Security Grade: " + data.grade + " | Score: " + data.scor
 
    for (const check of data.checks)
    {
-      console.log(check.header);
+      const paragraph = document.createElement("p");
+      paragraph.textContent = check.header;
+      results.appendChild(paragraph);
    }
 
 }
