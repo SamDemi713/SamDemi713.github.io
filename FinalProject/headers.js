@@ -15,5 +15,7 @@ const data = await response.json();
 
 console.log(data);
 
+results.textContent = "Security Grade: " + data.grade + " | Score: " + data.score + "/100";
+
 }
 );
