@@ -20,6 +20,12 @@ const response = await fetch(apiUrl);
 
 const data = await response.json();
 
+   if (!response.ok || !Array.isArray(data.checks))
+{
+    results.textContent = "Unable to retrieve security data.";
+    return;
+}
+
 console.log(data);
 
 results.textContent = "Security Grade: " + data.grade + " | Score: " + data.score + "/100";
