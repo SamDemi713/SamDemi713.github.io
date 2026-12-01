@@ -16,6 +16,9 @@ const url = websiteUrl.value;
    
 const apiUrl = "https://presend.pages.dev/api/url-reputation?url=" + encodeURIComponent(url);
 
+try
+{
+
 const response = await fetch(apiUrl);
 
 const data = await response.json();
@@ -30,6 +33,10 @@ console.log(data);
 
    results.textContent = "Status: " + data.status + " | " + data.note;
 
-
+}
+catch (error)
+   {
+      results.textContent = "Unable to connect to the API.";
+   }
 }
 );
