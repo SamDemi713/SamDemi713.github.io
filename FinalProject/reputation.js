@@ -14,7 +14,7 @@ const url = websiteUrl.value;
    return;
 }
    
-const apiUrl = "https://presend.pages.dev/api/security-headers?url=" + encodeURIComponent(url);
+const apiUrl = "https://presend.pages.dev/api/url-reputation?url=" + encodeURIComponent(url);
 
 const response = await fetch(apiUrl);
 
