@@ -10,7 +10,7 @@ const url = websiteUrl.value;
    if (url === "")
 {
     // Display an error message in results
-    return;
+   results.textContent = "Please enter a website URL.";
 }
    
 const apiUrl = "https://presend.pages.dev/api/security-headers?url=" + encodeURIComponent(url);
