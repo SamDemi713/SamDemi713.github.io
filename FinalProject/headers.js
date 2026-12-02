@@ -8,8 +8,9 @@ let headerData = null;
 
 async function checkHeaders()
 {
+   headerData = null;
 
-const url = websiteUrl.value;
+   const url = websiteUrl.value;
 
    if (url === "")
 {
