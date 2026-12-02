@@ -1,6 +1,6 @@
 # Website Security Checker
 
-**Developer:** Smajl Demirovic  
+**Developer:** Sam/Smajl Demirovic  
 **Course:** CSC 225 – Introduction to Web Development and the Internet  
 **Professor:** Briano Bruno  
 **Semester:** Fall 2026
