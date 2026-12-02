@@ -1,4 +1,5 @@
 const websiteUrl = document.getElementById("websiteUrl");
+
 const results = document.getElementById("results");
 
 async function checkReputation()
