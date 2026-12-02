@@ -38,6 +38,10 @@ const data = await response.json();
 
 console.log(data);
 
+if (data.malicious === true)
+{
+    results.textContent = "Status: Reported as malicious | " + data.note;
+}
 else if (data.status === "not_found" && data.malicious === false)
 {
     results.textContent = "Status: Not listed as malicious | " + data.note;
@@ -48,7 +52,7 @@ else
 }
 }
 catch (error)
-   {
-      results.textContent = "Unable to connect to the API.";
-   }
+{
+    results.textContent = "Unable to connect to the API.";
+}
 }
