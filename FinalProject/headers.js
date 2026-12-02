@@ -70,6 +70,11 @@ function filterHeaders()
 
    for (const check of headerData.checks)
 {
+   if (filter === "all" ||
+    (filter === "present" && check.present) ||
+    (filter === "missing" && !check.present))
+{
 
+}
 }
 }
