@@ -65,4 +65,11 @@ function filterHeaders()
     }
 
     const filter = headerFilter.value;
+
+   results.textContent = "Security Grade: " + headerData.grade + " | Score: " + headerData.score + "/100";
+
+   for (const check of headerData.checks)
+{
+
+}
 }
