@@ -14,3 +14,41 @@ body {
     color: white;
     text-decoration: underline;
 }
+.card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.form-control, .form-select {
+    background-color: #101820;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+}
+
+#results {
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
+
+#results p {
+    background-color: #1e293b;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .container {
+        width: 95%;
+    }
+}
