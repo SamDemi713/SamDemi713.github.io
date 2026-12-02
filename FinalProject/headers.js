@@ -69,7 +69,7 @@ function filterHeaders()
     (filter === "missing" && !check.present))
 {
    const paragraph = document.createElement("p");
-   paragraph.textContent = check.header + " - " + (check.present ? "Present" : "Missing") + " - " + check.points + "/" + check.max_points + " | " + check.advice
+   paragraph.textContent = check.header + " - " + (check.present ? "Present" : "Missing") + " - " + check.points + "/" + check.max_points + " | " + (check.advice || "No recommendation provided.");
    results.appendChild(paragraph);
 }
 }
