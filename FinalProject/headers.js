@@ -1,6 +1,9 @@
 const websiteUrl = document.getElementById("websiteUrl");
+
 const results = document.getElementById("results");
+
 const headerFilter = document.getElementById("headerFilter");
+
 let headerData = null;
 
 async function checkHeaders()
