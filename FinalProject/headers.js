@@ -74,7 +74,9 @@ function filterHeaders()
     (filter === "present" && check.present) ||
     (filter === "missing" && !check.present))
 {
-
+   const paragraph = document.createElement("p");
+   paragraph.textContent = check.header + " - " + (check.present ? "Present" : "Missing") + " - " + check.points + "/" + check.max_points + " | " + check.advice
+   results.appendChild(paragraph);
 }
 }
 }
