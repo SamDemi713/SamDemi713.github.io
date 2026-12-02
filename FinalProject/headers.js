@@ -57,3 +57,12 @@ catch (error)
       results.textContent = "Unable to connect to the API.";
    }
 }
+function filterHeaders()
+{
+    if (headerData === null)
+    {
+        return;
+    }
+
+    const filter = headerFilter.value;
+}
