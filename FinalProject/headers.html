@@ -36,6 +36,18 @@
 
     <button id="checkButton" class="btn btn-primary mt-3" onclick="checkHeaders()">Analyze Website</button>
 
+    <label for="headerFilter">Filter Security Headers</label>
+
+<select id="headerFilter">
+    
+    <option value="all">All Headers</option>
+    
+    <option value="present">Present Headers</option>
+    
+    <option value="missing">Missing Headers</option>
+    
+</select>
+
     <div id="results" class="mt-4"></div>
 
 </div>
