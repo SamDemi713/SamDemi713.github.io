@@ -37,8 +37,14 @@ const data = await response.json();
 
 console.log(data);
 
-   results.textContent = "Status: " + data.status + " | " + data.note;
-
+   else if (data.status === "not_found" && data.malicious === false)
+{
+    results.textContent = "Status: Not listed as malicious | " + data.note;
+}
+else
+{
+    results.textContent = "Status: Reputation unknown | " + data.note;
+}
 }
 catch (error)
    {
