@@ -41,6 +41,8 @@ const data = await response.json();
 
 console.log(data);
 
+   headerData = data;
+   
 results.textContent = "Security Grade: " + data.grade + " | Score: " + data.score + "/100";
 
    for (const check of data.checks)
