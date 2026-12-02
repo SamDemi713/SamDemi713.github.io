@@ -2,7 +2,7 @@ const websiteUrl = document.getElementById("websiteUrl");
 const checkButton = document.getElementById("checkButton");
 const results = document.getElementById("results");
 
-checkButton.addEventListener("click", async function()
+async function checkHeaders()
 {
 
 const url = websiteUrl.value;
@@ -51,4 +51,3 @@ catch (error)
       results.textContent = "Unable to connect to the API.";
    }
 }
-);
